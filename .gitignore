@@ -1,0 +1,25 @@
+# Dependencies
+# A pasta node_modules contém todas as dependências do projeto.
+# Ela é recriada com o comando 'npm install'.
+/node_modules
+
+# Environment Variables
+# O arquivo .env contém dados sensíveis como senhas de banco de dados.
+# NUNCA envie este arquivo para o repositório.
+.env
+
+# Build output
+# Pasta de distribuição/build personalizada.
+/dist/
+
+# Logs
+# Arquivos de log gerados durante a execução ou debug.
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS generated files
+# Arquivos gerados pelo sistema operacional (macOS, Windows).
+.DS_Store
+Thumbs.db

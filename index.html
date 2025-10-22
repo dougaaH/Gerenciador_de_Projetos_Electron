@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gerenciador de Projetos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <!-- Barra de Menu -->
+      <div class="menu-bar">
+        <div class="menu-item" id="menu-arquivo">Arquivo</div>
+        <div class="menu-item" id="menu-ajuda">Ajuda</div>
+      </div>
+
+      <!-- Cabeçalho -->
+      <div class="header">
+        <h1 class="app-title">Gerenciador de Projetos</h1>
+      </div>
+
+      <!-- Conteúdo Principal -->
+      <div class="main-content">
+        <div class="input-section">
+          <input
+            type="text"
+            id="taskInput"
+            class="task-input"
+            placeholder="Digite o nome de um novo projeto..."
+          />
+          <button id="addButton" class="add-button">Adicionar</button>
+        </div>
+
+        <div class="tasks-section">
+          <div class="section-header">
+            <h2>Meus Projetos</h2>
+          </div>
+          <div class="tasks-list" id="tasksList">
+            <!-- Projetos serão inseridos aqui -->
+            <div class="empty-state">
+              <p>Nenhum projeto encontrado. Adicione um novo para começar!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dropdowns do Menu (ficam ocultos) -->
+      <div class="dropdown" id="dropdown-arquivo">
+        <div class="dropdown-item" id="menu-sair">Sair</div>
+      </div>
+      <div class="dropdown" id="dropdown-ajuda">
+        <div class="dropdown-item" id="menu-sobre">Sobre</div>
+      </div>
+    </div>
+
+    <!-- Script da página -->
+    <script src="renderer.js"></script>
+  </body>
+</html>

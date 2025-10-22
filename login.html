@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Gerenciador de Projetos</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start; /* Alinha no topo */
+        height: 100vh; /* Ocupa a altura toda */
+        flex-direction: column;
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      }
+      /* Ajustes para o container principal na tela de login */
+      .app-container {
+        width: 400px;
+      }
+      .login-container {
+        background-color: #3c4049;
+        padding: 40px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        width: 320px;
+        text-align: center;
+      }
+      .login-container h1 {
+        margin-bottom: 20px;
+        color: #61dafb;
+      }
+      .login-container input {
+        width: calc(100% - 20px);
+        padding: 10px;
+        margin-bottom: 15px;
+        border-radius: 4px;
+        border: 1px solid #555;
+        background-color: #282c34;
+        color: #fff;
+      }
+      .login-container button {
+        width: 100%;
+        padding: 10px;
+      }
+      /* Estilo para o botão secundário (Registrar) */
+      .secondary-button {
+        background-color: #6c757d; /* Cinza */
+      }
+      .secondary-button:hover {
+        background-color: #5a6268;
+      }
+
+      #message {
+        margin-top: 15px;
+        color: #ff6b6b;
+        min-height: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app-container">
+      <div class="menu-bar">
+        <div class="menu-item" id="menu-arquivo">Arquivo</div>
+        <div class="menu-item" id="menu-ajuda">Ajuda</div>
+      </div>
+
+      <div
+        class="main-content"
+        style="padding: 40px 20px; justify-content: center; align-items: center"
+      >
+        <div class="login-container">
+          <h1>Login</h1>
+          <input type="text" id="username" placeholder="Usuário" required />
+          <input type="password" id="password" placeholder="Senha" required />
+          <button id="loginButton" class="add-button">Entrar</button>
+          <button
+            id="registerButton"
+            class="add-button secondary-button"
+            style="margin-top: 10px"
+          >
+            Registrar
+          </button>
+          <div id="message"></div>
+        </div>
+      </div>
+
+      <!-- Dropdowns do Menu (ficam ocultos até serem ativados) -->
+      <div class="dropdown" id="dropdown-arquivo">
+        <div class="dropdown-item" id="menu-sair">Sair</div>
+      </div>
+      <div class="dropdown" id="dropdown-ajuda">
+        <div class="dropdown-item" id="menu-sobre">Sobre</div>
+      </div>
+    </div>
+
+    <script src="loginRenderer.js"></script>
+  </body>
+</html>
